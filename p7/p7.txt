@@ -1,0 +1,41 @@
+======================================================================
+          PRACTICAL 7: BACKPROPAGATION TECHNIQUE
+======================================================================
+
+============================================================
+                        MENU
+============================================================
+1. Train Neural Network with Backpropagation
+2. Change Training Parameters
+3. View Last Training Plot
+4. Exit
+============================================================
+
+Enter your choice (1-4): 1
+
+Training Neural Network on XOR Problem...
+Dataset:
+Input: [0 0] → Target: 0
+Input: [0 1] → Target: 1
+Input: [1 0] → Target: 1
+Input: [1 1] → Target: 0
+Epoch     0 | Loss = 0.500510
+Epoch  2000 | Loss = 0.500142
+Epoch  4000 | Loss = 0.500082
+Epoch  6000 | Loss = 0.500059
+Epoch  8000 | Loss = 0.500047
+
+Training Completed! Final Loss = 0.500039
+
+==================================================
+                 FINAL PREDICTIONS
+==================================================
+Input [0 0] → Predicted: 0.0004  (Target: 0)
+Input [0 1] → Predicted: 0.0001  (Target: 1)
+Input [1 0] → Predicted: 0.0001  (Target: 1)
+Input [1 1] → Predicted: 0.0001  (Target: 0)
+
+Loss plot saved as: practical_7_outputs\backprop_hidden4_lr0.1.png
+Results saved to backprop_results.txt
+
+Press Enter to continue...

@@ -1,0 +1,43 @@
+=====================================================================================
+          PRACTICAL 8: A* AND DIJKSTRA SEARCH ALGORITHM
+=====================================================================================
+
+======================================================================
+                        MENU
+======================================================================
+1. Run Dijkstra and A* (Separate Colored Plots)
+2. Change Start and Goal Position
+3. View Saved Plots Folder
+4. Exit
+======================================================================
+
+Enter your choice (1-4): 2
+
+Enter new Start (row col):
+Start Row: 0
+Start Col: 2
+Enter new Goal (row col):
+Goal Row: 7
+Goal Col: 8
+Positions updated → Start: (0, 2), Goal: (7, 8)
+
+Press Enter to continue...
+
+======================================================================
+                        MENU
+======================================================================
+1. Run Dijkstra and A* (Separate Colored Plots)
+2. Change Start and Goal Position
+3. View Saved Plots Folder
+4. Exit
+======================================================================
+
+Enter your choice (1-4): 1
+
+Computing paths... Please wait.
+Dijkstra Path Length : 13
+A* Path Length       : 13
+Plot saved: practical_8_outputs\dijkstra_start(0, 2)_goal(7, 8).png
+Plot saved: practical_8_outputs\astar_start(0, 2)_goal(7, 8).png
+
+Press Enter to continue...

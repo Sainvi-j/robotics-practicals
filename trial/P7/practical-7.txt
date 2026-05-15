@@ -1,0 +1,42 @@
+=== XOR Dataset ===
+Inputs X: 
+ [[0 0]   
+ [0 1]    
+ [1 0]    
+ [1 1]]   
+Targets y:
+ [[0]     
+ [1]      
+ [1]      
+ [0]]     
+
+=== Network Initialization ===
+w1 shape: (2, 4)  (initial sample:
+ [[ 0.24835708 -0.06913215  0.32384427  0.76151493]
+ [-0.11707669 -0.11706848  0.78960641  0.38371736]]
+w1 shape: (2, 4)  (initial sample:
+ [[ 0.24835708 -0.06913215  0.32384427  0.76151493]
+ [-0.11707669 -0.11706848  0.78960641  0.38371736]]
+ [[ 0.24835708 -0.06913215  0.32384427  0.76151493]
+ [-0.11707669 -0.11706848  0.78960641  0.38371736]]
+ [-0.11707669 -0.11706848  0.78960641  0.38371736]]
+w2 shape: (4, 1)
+w2 shape: (4, 1)
+
+Epoch 0: Loss = 0.5005
+Epoch 0: Loss = 0.5005
+Epoch 2000: Loss = 0.5001
+Epoch 4000: Loss = 0.5001
+Epoch 6000: Loss = 0.5001
+Epoch 8000: Loss = 0.5000
+
+Final Loss: 0.5000
+
+=== Final Predictions ===
+Input [0 0] → Predicted: 0.0004 (Target: 0)
+Input [0 1] → Predicted: 0.0001 (Target: 1)
+Input [1 0] → Predicted: 0.0001 (Target: 1)
+Input [1 1] → Predicted: 0.0001 (Target: 0)
+
+Weights saved: final_w1.txt, final_w2.txt
+Plot saved: backprop_loss.png

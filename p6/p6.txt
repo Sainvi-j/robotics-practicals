@@ -1,0 +1,37 @@
+===========================================================================
+          PRACTICAL 6: ARM MATRIX FOR END EFFECTOR
+===========================================================================
+
+============================================================
+                        MENU
+============================================================
+1. Compute Arm Matrix (2-Link Planar)
+2. Change Link Lengths (L1 & L2)
+3. View Saved Plots & Results
+4. Exit
+============================================================
+
+Enter your choice (1-4): 1
+
+--- Enter Joint Angles ---
+Enter θ₁ (Joint 1 angle in degrees): 30
+Enter θ₂ (Joint 2 angle in degrees): 45
+
+============================================================
+                    RESULTS - ARM MATRIX
+============================================================
+Link Lengths     : L1 = 1.0m, L2 = 1.0m
+Joint Angles     : θ₁ = 30.0°, θ₂ = 45.0°
+
+Arm Matrix (⁰T₂):
+[[ 0.2588 -0.9659  0.      1.1248]
+ [ 0.9659  0.2588  0.      1.4659]
+ [ 0.      0.      1.      0.    ]
+ [ 0.      0.      0.      1.    ]]
+
+End-Effector Position: x = 1.1248 m, y = 1.4659 m, z = 0.0000 m
+============================================================
+Results saved to arm_matrix_results.txt
+Plot saved: practical_6_outputs\arm_theta1_30.0_theta2_45.0.png
+
+Press Enter to continue...

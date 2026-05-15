@@ -1,0 +1,42 @@
+======================================================================
+          PRACTICAL 5: VELOCITY OF A POINT ON A FRAME
+======================================================================
+          (2-Link Planar Robotic Arm using Jacobian)
+
+============================================================
+                        MENU
+============================================================
+1. Calculate End-Effector Velocity
+2. Change Link Lengths (L1 & L2)
+3. View Last Saved Plot
+4. Exit
+============================================================
+
+Enter your choice (1-4): 1
+
+--- Enter Joint Angles and Velocities ---
+Enter θ₁ (Joint 1 angle in degrees): 30  
+Enter θ₂ (Joint 2 angle in degrees): 45
+Enter θ̇₁ (Joint 1 velocity in rad/s): 0.8
+Enter θ̇₂ (Joint 2 velocity in rad/s): 0.5
+
+Enter L1 (length of first link in m) [default 1.0]: 
+Enter L2 (length of second link in m) [default 1.0]: 
+
+==================================================
+                    RESULTS
+==================================================
+Link Lengths     : L1 = 1.0m, L2 = 1.0m
+Joint Angles     : θ₁ = 30.0°, θ₂ = 45.0°
+Joint Velocities : θ̇₁ = 0.8 rad/s, θ̇₂ = 0.5 rad/s
+
+Jacobian Matrix J:
+[[-1.4659 -0.9659]
+ [ 1.1248  0.2588]]
+
+End-Effector Linear Velocity:
+   vx = -1.6557 m/s
+   vy = 1.0293 m/s
+Angular Velocity (ω_z) = 1.3000 rad/s
+==================================================
+Plot saved as: practical_5_outputs\velocity_theta1_30.0_theta2_45.0.png

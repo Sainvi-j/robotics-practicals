@@ -1,0 +1,55 @@
+============================================================
+          PRACTICAL 4: FUNDAMENTAL ROTATIONS
+============================================================
+
+Enter the coordinates of the point (x, y, z):
+x = 2
+y = 3
+z = 4
+
+Original Point: [2.0, 3.0, 4.0]
+
+==================================================
+                  MENU
+==================================================
+1. Rotate about X-axis
+2. Rotate about Y-axis
+3. Rotate about Z-axis
+4. Combined Rotations (Multiple axes)
+5. Change the Point
+6. Exit
+==================================================
+
+Enter your choice (1-6): 4
+
+--- Combined Rotations ---
+Enter rotations in the order you want to apply (right to left in matrix multiplication)
+How many rotations do you want to combine? (max 3): 3
+
+Rotation 1:
+Enter axis (X/Y/Z): X
+Enter angle in degrees: 60
+
+Rotation 2:
+Enter axis (X/Y/Z): Y
+Enter angle in degrees: 40
+
+Rotation 3:
+Enter axis (X/Y/Z): Z
+Enter angle in degrees: 90
+
+--- Final Combined Result ---
+
+Combined Rotation Matrix R:
+[[ 0.     -0.5     0.866 ]
+ [ 0.766   0.5567  0.3214]
+ [-0.6428  0.6634  0.383 ]]
+
+Final Homogeneous Matrix T:
+[[ 0.     -0.5     0.866   0.    ]
+ [ 0.766   0.5567  0.3214  0.    ]
+ [-0.6428  0.6634  0.383   0.    ]
+ [ 0.      0.      0.      1.    ]]
+Final Transformed Point: [1.9641, 4.4877, 2.2368]
+
+Press Enter to continue...

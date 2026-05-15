@@ -1,0 +1,32 @@
+================================================================================
+   PRACTICAL 7: BACKPROPAGATION FOR INVERSE KINEMATICS (Robotics Application)       
+================================================================================    
+Task: Train Neural Network to predict joint angles (θ1, θ2) from end-effector (x, y)
+
+=================================================================
+                        MENU
+=================================================================
+1. Train Neural Network for Inverse Kinematics
+2. Change Training Parameters
+3. Test with Custom (x, y) Position
+4. View Last Training Plot
+5. Exit
+=================================================================
+
+Enter your choice (1-5): 1
+
+Generating 1000 training samples for Inverse Kinematics...
+Starting training...
+
+Epoch     0 | Loss = 0.288843
+Epoch  2000 | Loss = 0.498635
+Epoch  4000 | Loss = 0.498636
+Epoch  6000 | Loss = 0.498636
+Epoch  8000 | Loss = 0.498636
+Epoch 10000 | Loss = 0.498637
+
+Training Completed! Final Loss = 0.498637
+Loss plot saved: practical_7_ik_outputs\ik_backprop_hidden8.png
+Results saved successfully!
+
+Press Enter to continue...

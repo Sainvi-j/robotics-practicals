@@ -1,0 +1,19 @@
+=== Robot Configuration ===
+Joint angles q (rad): [0.52359878 0.78539816]  
+Joint velocities q_dot (rad/s): [0.5 0.3]      
+
+=== End-Effector Position ===
+EE position (x, y): [1.12484445 1.46592583]    
+
+=== Jacobian Matrix J ===
+J (linear velocity part):
+ [[-1.466 -0.966]
+ [ 1.125  0.259]]
+
+=== End-Effector Velocity ===
+Linear velocity (v_x, v_y) m/s: [-1.023  0.64 ]
+Angular velocity ω_z (rad/s): 0.8
+Full v_ee: [-1.023  0.64   0.8  ]
+
+Ignoring fixed y limits to fulfill fixed data aspect with adjustable data limits.
+Outputs saved: jacobian.txt, velocity.txt, arm_velocity.png

@@ -1,0 +1,4 @@
+PRACTICAL 7: Backpropagation for Inverse Kinematics
+Hidden Neurons: 8 | Learning Rate: 0.08 | Epochs: 12000
+Final Loss: 0.498637
+Link Lengths: L1=1.0, L2=1.0
